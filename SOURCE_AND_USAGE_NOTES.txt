@@ -1,0 +1,5 @@
+Environmental attribution and transformations are documented in README.md and environmental_variables.csv.
+PFT source: Chen et al. (2022), DOI 10.1038/s41597-022-01208-6; dataset DOI 10.5281/zenodo.4584775, CC BY.
+Topography: Amatulli et al. (2018), DOI 10.1038/sdata.2018.40; dataset DOI 10.1594/PANGAEA.867115, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+WorldClim: source-only references, not redistributed; https://www.worldclim.org/about.html.
+Code rights remain with their authors; no license was selected on their behalf.
